@@ -1,0 +1,237 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{f8c53606-aea7-487c-bf8d-745af4fcad87}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Player">
+      <UniqueIdentifier>{f66eee77-9a90-4457-b0cb-9864ed7006c6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Resource">
+      <UniqueIdentifier>{687303d4-6c60-4260-9267-56543633cf8b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GameSetting">
+      <UniqueIdentifier>{8e930324-f810-4a37-8c58-c20cc9372446}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Map">
+      <UniqueIdentifier>{c839f23f-aca9-4bd0-a780-0b0d539bf797}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Key">
+      <UniqueIdentifier>{cef0a683-cc77-4ae3-a63e-663be566c546}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Enemy">
+      <UniqueIdentifier>{971db89a-44a7-4fc2-9a7c-7775092ec520}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Data">
+      <UniqueIdentifier>{07545913-5a37-4875-8580-31d8523a679c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Frame">
+      <UniqueIdentifier>{bcc20713-9da3-4fd9-8cbc-62a06404dcb8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Time">
+      <UniqueIdentifier>{877e24fb-f4c3-491f-a201-d264c344327b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Scene">
+      <UniqueIdentifier>{436904c6-5d94-4bd7-883a-93f83ec8437a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\AudioSource">
+      <UniqueIdentifier>{00c3e626-2330-488b-8f04-c454f93e438b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\BackGround">
+      <UniqueIdentifier>{a0da0d44-a570-4e73-b9bf-2036c2e96097}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Zanki">
+      <UniqueIdentifier>{2b8f9e7a-e067-4bc7-97c3-05eb34d30444}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Particle">
+      <UniqueIdentifier>{d34d512e-8f8f-45d0-abf3-d89c91f1a7e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\BG">
+      <UniqueIdentifier>{d8b6a5a2-3574-46d2-bc1d-dd841798275b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Resource\Font">
+      <UniqueIdentifier>{c40a3b8d-646d-4b46-8155-b6edfab83d2c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Goal">
+      <UniqueIdentifier>{eb490ec9-ad1b-4986-8a5b-595ef84395ed}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\main.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Player\Player.cpp">
+      <Filter>Source\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Map\Map.cpp">
+      <Filter>Source\Map</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Enemy\Enemy.cpp">
+      <Filter>Source\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Frame\Frame.cpp">
+      <Filter>Source\Frame</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Time\Time.cpp">
+      <Filter>Source\Time</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scene\Scene.cpp">
+      <Filter>Source\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Key\CheckKey.cpp">
+      <Filter>Source\Key</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\BackGround\BackGround.cpp">
+      <Filter>Source\BackGround</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Zanki\Zanki.cpp">
+      <Filter>Source\Zanki</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Particle\Particle.cpp">
+      <Filter>Source\Particle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\scroll action\Source\BackGround\BackGround.cpp">
+      <Filter>Source\BG</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Enemy\Enemy2.cpp">
+      <Filter>Source\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Enemy\Enemy3.cpp">
+      <Filter>Source\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Enemy\Enemy4.cpp">
+      <Filter>Source\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Enemy\Enemy5.cpp">
+      <Filter>Source\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Enemy\Enemy6.cpp">
+      <Filter>Source\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Enemy\PipeEnemy.cpp">
+      <Filter>Source\Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Goal\Goal.cpp">
+      <Filter>Source\Goal</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Source\Player\Player.h">
+      <Filter>Source\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameSetting\GameSetting.h">
+      <Filter>Source\GameSetting</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Map\Map.h">
+      <Filter>Source\Map</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Enemy\Enemy.h">
+      <Filter>Source\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Data\Data.h">
+      <Filter>Source\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Frame\Frame.h">
+      <Filter>Source\Frame</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Time\Time.h">
+      <Filter>Source\Time</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scene\Scene.h">
+      <Filter>Source\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Key\CheckKey.h">
+      <Filter>Source\Key</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\BackGround\BackGround.h">
+      <Filter>Source\BackGround</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Zanki\Zanki.h">
+      <Filter>Source\Zanki</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Particle\Particle.h">
+      <Filter>Source\Particle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\scroll action\Source\BackGround\BackGround.h">
+      <Filter>Source\BG</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Enemy\Enemy2.h">
+      <Filter>Source\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Enemy\Enemy3.h">
+      <Filter>Source\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Enemy\Enemy4.h">
+      <Filter>Source\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Enemy\Enemy5.h">
+      <Filter>Source\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Enemy\Enemy6.h">
+      <Filter>Source\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Enemy\PipeEnemy.h">
+      <Filter>Source\Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Goal\Goal.h">
+      <Filter>Source\Goal</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Source\Resource\player1R_3 (1).png">
+      <Filter>Source\Resource</Filter>
+    </Image>
+    <Image Include="Source\Resource\block_00.png">
+      <Filter>Source\Resource</Filter>
+    </Image>
+    <Image Include="Source\Resource\character_monster_slime_green.png">
+      <Filter>Source\Resource</Filter>
+    </Image>
+    <Image Include="Source\Resource\player1L_1.png">
+      <Filter>Source\Resource</Filter>
+    </Image>
+    <Image Include="Source\Resource\player1R_0.png">
+      <Filter>Source\Resource</Filter>
+    </Image>
+    <Image Include="Source\Resource\block_ishi.png">
+      <Filter>Source\Resource</Filter>
+    </Image>
+    <Image Include="Source\Resource\block_gold.png">
+      <Filter>Source\Resource</Filter>
+    </Image>
+    <Image Include="Source\Resource\gauge_heart_empty.png">
+      <Filter>Source\Resource</Filter>
+    </Image>
+    <Image Include="Source\Resource\gauge_heart_max.png">
+      <Filter>Source\Resource</Filter>
+    </Image>
+    <Image Include="Source\Resource\publicdomainq-0052645resjep.png">
+      <Filter>Source\Resource</Filter>
+    </Image>
+    <Image Include="Source\Resource\player1D_0.png">
+      <Filter>Source\Resource</Filter>
+    </Image>
+    <Image Include="Source\Resource\character_monster_slime_purple.png">
+      <Filter>Source\Resource</Filter>
+    </Image>
+    <Image Include="Source\Resource\character_monster_slime_red.png">
+      <Filter>Source\Resource</Filter>
+    </Image>
+    <Image Include="Source\Resource\1950.jpg">
+      <Filter>Source\Resource</Filter>
+    </Image>
+    <Image Include="Source\Resource\パックンフラワー.png">
+      <Filter>Source\Resource</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="Source\AudioSource\ニュッ2 (1).mp3">
+      <Filter>Source\AudioSource</Filter>
+    </Media>
+  </ItemGroup>
+  <ItemGroup>
+    <Font Include="Source\Resource\Font\PressStart2P-Regular.ttf">
+      <Filter>Source\Resource\Font</Filter>
+    </Font>
+  </ItemGroup>
+</Project>
